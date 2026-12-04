@@ -1,0 +1,13 @@
+[package]
+name = "rust-crawler"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+csv = "1.4.0"
+dotenvy = "0.15.7"
+reqwest = { version = "0.13.5", features = ["blocking"] }
+scraper = "0.29.0"
+serde = { version = "1.0.229", features = ["derive"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time"] }
+url = "2.5.9"
